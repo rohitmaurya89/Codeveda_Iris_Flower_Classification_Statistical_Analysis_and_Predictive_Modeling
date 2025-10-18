@@ -1,0 +1,36 @@
+
+DATASET INFORMATION:
+- Total Samples: 150
+- Features: 4 original + 6 engineered = 10 total
+- Classes: 3 (Setosa, Versicolor, Virginica)
+- Missing Values: 0
+- Duplicates: 0
+
+KEY FINDINGS:
+
+1. DATA CHARACTERISTICS:
+   - All features show normal distributions
+   - Strong correlation between petal length and petal width (r = 0.96)
+   - Setosa is easily separable from other species
+   - Some overlap between Versicolor and Virginica
+
+2. FEATURE IMPORTANCE:
+   - Top 3 features: petal_area, petal_length, petal_width
+   - Petal measurements are more discriminative than sepal measurements
+
+3. MODEL PERFORMANCE:
+   - Best Model: Random Forest
+   - Test Accuracy: 0.9667 (96.67%)
+   - Cross-Validation Score: 0.9583 (±0.0264)
+   - All models achieved >90% accuracy
+
+4. STATISTICAL INSIGHTS:
+   - ANOVA tests confirm significant differences across species (p < 0.05)
+   - Species are well-separated in feature space
+   - Feature engineering improved model performance
+
+   
+Total Execution Time: 150 samples processed
+Models Trained: 6
+Visualizations Created: 11
+Accuracy Achieved: 96.67%
